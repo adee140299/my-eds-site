@@ -17,3 +17,16 @@
   color: #59636e;
   font-size: 1rem;
 }
+/* Dark Variant */
+.my-card.dark .my-card-row {
+  background-color: #1f2328;
+  border-color: #3d444d;
+}
+
+.my-card.dark .my-card-title {
+  color: #ffffff;
+}
+
+.my-card.dark .my-card-desc {
+  color: #d0d7de;
+}
